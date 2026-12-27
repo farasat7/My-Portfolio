@@ -1,4 +1,4 @@
-# Farasat Shahkaar — Cinematic Developer Portfolio
+# Farasat Shahkaar - Cinematic Developer Portfolio
 
 An original, responsive portfolio built with React, Vite, Framer Motion, CSS animations and Lucide icons. The visual direction uses a custom WebGL fluid-ink background, delayed cursor-following trails, floating interface elements, orbital graphics and scroll reveals. It is inspired by a cinematic portfolio style, but its identity, layout, copy and visuals are original.
 
